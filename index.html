@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Freedom — Daily Reminder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <span class="nav-logo">Freedom</span>
+      <div class="nav-tabs">
+        <button class="tab-btn active" data-tab="home">Home</button>
+        <button class="tab-btn" data-tab="truths">Truths</button>
+        <button class="tab-btn" data-tab="tracker">Tracker</button>
+        <button class="tab-btn" data-tab="affirm">Affirm</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HOME TAB -->
+  <section class="tab-section active" id="tab-home">
+    <div class="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Your daily reminder</p>
+        <h1 class="hero-title">Reclaim your<br /><em>God-given spirit</em></h1>
+        <p class="hero-sub">Pornography addiction takes everything — your spirit, your zeal, your clarity. This app is your daily anchor back to who you truly are.</p>
+        <div class="hero-streak-pill">
+          <span class="pill-dot"></span>
+          <span id="hero-streak-text">0 days free this month</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="quote-card">
+      <div class="quote-top">
+        <span class="quote-glyph">&ldquo;</span>
+        <button class="quote-refresh" id="quote-refresh-btn" title="New quote">&#8635;</button>
+      </div>
+      <p class="quote-body" id="quote-body">You were made for more than this. Every time you resist, you reclaim a piece of your God-given strength.</p>
+      <div class="quote-footer">
+        <span class="quote-label">Truth for today</span>
+        <div class="quote-dots" id="quote-dots"></div>
+      </div>
+    </div>
+
+    <div class="home-grid">
+      <div class="home-stat-card">
+        <div class="stat-icon purple">&#10022;</div>
+        <div class="stat-label">Spirit</div>
+        <div class="stat-value">Drained</div>
+        <div class="stat-note">by every session</div>
+      </div>
+      <div class="home-stat-card">
+        <div class="stat-icon coral">&#9889;</div>
+        <div class="stat-label">Zeal</div>
+        <div class="stat-value">Stolen</div>
+        <div class="stat-note">that God gave you</div>
+      </div>
+      <div class="home-stat-card">
+        <div class="stat-icon teal">&#10022;</div>
+        <div class="stat-label">Freedom</div>
+        <div class="stat-value">Possible</div>
+        <div class="stat-note">starting today</div>
+      </div>
+    </div>
+
+    <div class="cta-banner">
+      <p>Need a scripture and prayer right now?</p>
+      <button class="cta-btn-main" onclick="openPrayer()">Get prayer + scripture &rarr;</button>
+    </div>
+  </section>
+
+  <!-- TRUTHS TAB -->
+  <section class="tab-section" id="tab-truths">
+    <div class="page-header">
+      <h2 class="page-title">What it actually does</h2>
+      <p class="page-sub">These are not opinions. They are documented realities — spiritual, neurological, relational.</p>
+    </div>
+
+    <div class="truth-list">
+      <div class="truth-item" data-color="purple">
+        <div class="truth-num">01</div>
+        <div class="truth-body">
+          <h3>It drains your spirit</h3>
+          <p>Pornography creates a false spiritual emptiness — a shame cycle that separates you from God, from yourself, and from authentic connection with others. It does not fill; it hollows. Every session leaves your spirit a little more parched.</p>
+          <div class="truth-tag">Spiritual</div>
+        </div>
+      </div>
+      <div class="truth-item" data-color="coral">
+        <div class="truth-num">02</div>
+        <div class="truth-body">
+          <h3>It steals your energy and zeal</h3>
+          <p>The drive, ambition, and fire God placed inside you is real and precious. Addiction redirects that sacred energy into a loop of craving and regret — leaving you fatigued, unmotivated, and empty after every encounter.</p>
+          <div class="truth-tag">Physical</div>
+        </div>
+      </div>
+      <div class="truth-item" data-color="pink">
+        <div class="truth-num">03</div>
+        <div class="truth-body">
+          <h3>It rewires your mind against you</h3>
+          <p>Repeated exposure changes how your brain perceives intimacy, beauty, and real relationships. Dopamine pathways are literally restructured. Real life feels dull. Real people seem less. Your view of yourself and others made in God's image becomes distorted.</p>
+          <div class="truth-tag">Neurological</div>
+        </div>
+      </div>
+      <div class="truth-item" data-color="teal">
+        <div class="truth-num">04</div>
+        <div class="truth-body">
+          <h3>It is not what God intended</h3>
+          <p>You are fearfully and wonderfully made. The zeal, purpose, and life force in you are divine gifts — not accidents. Pornography is a counterfeit that mimics connection while silently destroying every real thing it touches.</p>
+          <div class="truth-tag">Spiritual</div>
+        </div>
+      </div>
+      <div class="truth-item" data-color="blue">
+        <div class="truth-num">05</div>
+        <div class="truth-body">
+          <h3>Freedom is real and achievable</h3>
+          <p>Every single day you choose freedom, your spirit grows stronger and your brain heals. Recovery is not about willpower alone — it is about returning to who God designed you to be. Thousands have walked out of this. You will too.</p>
+          <div class="truth-tag">Hope</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRACKER TAB -->
+  <section class="tab-section" id="tab-tracker">
+    <div class="page-header">
+      <h2 class="page-title">Freedom tracker</h2>
+      <p class="page-sub">Mark every day you chose freedom. Watch the green grow. This is your story being rewritten.</p>
+    </div>
+
+    <div class="tracker-hero">
+      <div class="tracker-big" id="tracker-count">0</div>
+      <div class="tracker-label">days free this month</div>
+      <div class="tracker-month" id="tracker-month-label"></div>
+    </div>
+
+    <div class="calendar-wrap">
+      <div class="cal-weekdays">
+        <span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
+      </div>
+      <div class="cal-grid" id="cal-grid"></div>
+    </div>
+
+    <div class="tracker-legend">
+      <div class="leg-item"><div class="leg-dot free"></div><span>Free day</span></div>
+      <div class="leg-item"><div class="leg-dot today"></div><span>Today</span></div>
+      <div class="leg-item"><div class="leg-dot empty"></div><span>Not marked</span></div>
+    </div>
+
+    <div class="tracker-message" id="tracker-message"></div>
+  </section>
+
+  <!-- AFFIRM TAB -->
+  <section class="tab-section" id="tab-affirm">
+    <div class="page-header">
+      <h2 class="page-title">Speak this over yourself</h2>
+      <p class="page-sub">Words carry power. Speak these aloud every morning. They are not wishful thinking — they are truth.</p>
+    </div>
+
+    <div class="affirm-list">
+      <div class="affirm-card" data-idx="0">
+        <div class="affirm-number">I</div>
+        <div class="affirm-text">I am not my addiction. I am a child of God, made with purpose and unshakeable dignity.</div>
+        <button class="affirm-speak">Speak it &uarr;</button>
+      </div>
+      <div class="affirm-card" data-idx="1">
+        <div class="affirm-number">II</div>
+        <div class="affirm-text">My energy and zeal belong to the calling God placed on my life — not to a screen.</div>
+        <button class="affirm-speak">Speak it &uarr;</button>
+      </div>
+      <div class="affirm-card" data-idx="2">
+        <div class="affirm-number">III</div>
+        <div class="affirm-text">Every moment I choose freedom, I choose myself, my future, and my God-given destiny.</div>
+        <button class="affirm-speak">Speak it &uarr;</button>
+      </div>
+      <div class="affirm-card" data-idx="3">
+        <div class="affirm-number">IV</div>
+        <div class="affirm-text">I deserve real intimacy, genuine joy, and a spirit that is completely free.</div>
+        <button class="affirm-speak">Speak it &uarr;</button>
+      </div>
+      <div class="affirm-card" data-idx="4">
+        <div class="affirm-number">V</div>
+        <div class="affirm-text">God's grace is greater than my struggle. I am loved, I am not alone, and I am already free.</div>
+        <button class="affirm-speak">Speak it &uarr;</button>
+      </div>
+    </div>
+
+    <div class="accountability-box">
+      <h3>You were not made to fight alone</h3>
+      <p>Accountability with a trusted pastor, counsellor, or friend is one of the most powerful tools in recovery. It is not weakness — it is wisdom. Reach out today.</p>
+      <div class="account-actions">
+        <button class="account-btn primary" onclick="openPrayer()">Get prayer + scripture &rarr;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRAYER MODAL -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div class="modal-icon">&#10022;</div>
+      <h3 class="modal-title">Prayer & Scripture</h3>
+      <div class="modal-body" id="modal-body">
+        <div class="modal-loading">
+          <div class="spinner"></div>
+          <p>Seeking wisdom for you…</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
